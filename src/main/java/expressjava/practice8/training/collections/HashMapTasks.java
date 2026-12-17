@@ -1,4 +1,4 @@
-package expressjava.practice8.training;
+package expressjava.practice8.training.collections;
 
 import java.util.HashMap;
 import java.util.Map;

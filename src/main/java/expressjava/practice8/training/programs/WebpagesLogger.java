@@ -1,4 +1,4 @@
-package expressjava.practice8.training;
+package expressjava.practice8.training.programs;
 
 import java.util.HashSet;
 import java.util.Set;

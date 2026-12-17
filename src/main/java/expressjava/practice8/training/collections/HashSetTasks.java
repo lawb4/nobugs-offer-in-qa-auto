@@ -1,4 +1,4 @@
-package expressjava.practice8.training;
+package expressjava.practice8.training.collections;
 
 import java.util.ArrayList;
 import java.util.HashSet;
