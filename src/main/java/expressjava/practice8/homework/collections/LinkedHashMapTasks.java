@@ -1,6 +1,8 @@
 package expressjava.practice8.homework.collections;
 
 import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.SequencedMap;
 
 public class LinkedHashMapTasks {
     public static void main(String[] args) {
@@ -10,7 +12,7 @@ public class LinkedHashMapTasks {
     }
 
     public static void task1() {
-        LinkedHashMap<String, Integer> map = new LinkedHashMap<>();
+        Map<String, Integer> map = new LinkedHashMap<>();
         for (int i = 0; i < 5; i++) {
             map.put("K" + i, i);
         }
@@ -18,7 +20,7 @@ public class LinkedHashMapTasks {
     }
 
     public static String task2(String contact) {
-        LinkedHashMap<String, String> phoneBook = new LinkedHashMap<>();
+        Map<String, String> phoneBook = new LinkedHashMap<>();
 
         phoneBook.put("Ivan", "+8 029 132 56 78");
         phoneBook.put("Mary", "+8 025 532 56 89");
@@ -28,7 +30,7 @@ public class LinkedHashMapTasks {
     }
 
     public static void task3() {
-        LinkedHashMap<String, String> map = new LinkedHashMap<>();
+        SequencedMap<String, String> map = new LinkedHashMap<>();
         for (int i = 0; i < 11; i++) {
             putAndCheckMapSize(map, "K" + i, "V" + i);
         }
@@ -36,7 +38,7 @@ public class LinkedHashMapTasks {
     }
 
     public static void putAndCheckMapSize(
-            LinkedHashMap<String, String> map, String key, String value) {
+            SequencedMap<String, String> map, String key, String value) {
         map.put(key, value);
         if (map.size() > 10) {
             map.pollFirstEntry();

@@ -1,5 +1,7 @@
 package expressjava.practice8.homework.collections;
 
+import java.util.Map;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 public class TreeMapTasks {
@@ -10,7 +12,7 @@ public class TreeMapTasks {
     }
 
     public static void task1() {
-        TreeMap<String, Integer> map = new TreeMap<>();
+        Map<String, Integer> map = new TreeMap<>();
         map.put("K2", 2);
         map.put("K1", 1);
         map.put("K3", 3);
@@ -20,7 +22,7 @@ public class TreeMapTasks {
     }
 
     public static void task2() {
-        TreeMap<Integer, Integer> map = new TreeMap<>();
+        NavigableMap<Integer, Integer> map = new TreeMap<>();
 
         for (int i = 0; i < 5; i++) {
             map.put(i, i + 1);
@@ -32,7 +34,7 @@ public class TreeMapTasks {
     }
 
     public static void task3() {
-        TreeMap<Integer, String> staff = new TreeMap<>();
+        NavigableMap<Integer, String> staff = new TreeMap<>();
 
         staff.put(100101, "Ivan");
         staff.put(100152, "Viktor");

@@ -15,13 +15,13 @@ public class HashSetTasks {
     }
 
     public static void task1() {
-        HashSet<Integer> ints = new HashSet<>(Set.of(1, 2, 3, 4));
+        Set<Integer> ints = new HashSet<>(Set.of(1, 2, 3, 4, 5));
         ints.add(4);
         System.out.println(ints);
     }
 
     public static void task2() {
-        HashSet<Integer> ints = new HashSet<>(Set.of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
+        Set<Integer> ints = new HashSet<>(Set.of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
         int target = 7;
 
         System.out.println("Содержится ли число " + target + " в данном HashSet? " + ints.contains(target));
@@ -32,7 +32,7 @@ public class HashSetTasks {
     }
 
     public static void task4() {
-        HashSet<String> names = new HashSet<>(Set.of(
+        Set<String> names = new HashSet<>(Set.of(
                 "Alex",
                 "Yegor",
                 "Viktor",
@@ -42,6 +42,8 @@ public class HashSetTasks {
         String myName = "Yegor";
         if (names.contains(myName)) {
             System.out.println("HashSet содержит моё имя");
+        } else {
+            System.out.println("Имя отсутствует в HashSet");
         }
     }
 }

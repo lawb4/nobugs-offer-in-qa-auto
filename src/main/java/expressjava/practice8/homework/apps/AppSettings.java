@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class AppSettings {
-    private Map<String, String> appSettings = new HashMap<>();
+    private final Map<String, String> appSettings = new HashMap<>();
 
     public void set(String settingName, String settingValue) {
         appSettings.put(settingName, settingValue);

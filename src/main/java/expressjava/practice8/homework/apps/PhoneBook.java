@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class PhoneBook {
-    private Map<String, String> phoneBook = new HashMap<>();
+    private final Map<String, String> phoneBook = new HashMap<>();
 
     public void add(String contactName, String phone) {
         phoneBook.put(contactName, phone);

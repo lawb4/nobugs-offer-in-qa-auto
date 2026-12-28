@@ -1,11 +1,12 @@
 package expressjava.practice8.homework.collections;
 
 import java.util.LinkedHashSet;
+import java.util.Set;
 
 public class LinkedHashSetTasks {
     public static void main(String[] args) {
         task1();
-        LinkedHashSet<String> set = new LinkedHashSet<>();
+        Set<String> set = new LinkedHashSet<>();
         task2(set, "s1");
         System.out.println(set); // [s1]
         task2(set, "s2");
@@ -15,7 +16,7 @@ public class LinkedHashSetTasks {
     }
 
     public static void task1() {
-        LinkedHashSet<String> str = new LinkedHashSet<>();
+        Set<String> str = new LinkedHashSet<>();
 
         str.add("s3");
         str.add("s2");
@@ -26,7 +27,7 @@ public class LinkedHashSetTasks {
         System.out.println(str);
     }
 
-    public static void task2(LinkedHashSet<String> set, String str) {
+    public static void task2(Set<String> set, String str) {
         set.add(str);
     }
 }

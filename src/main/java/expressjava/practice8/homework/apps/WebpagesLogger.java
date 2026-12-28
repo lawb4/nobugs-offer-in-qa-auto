@@ -4,7 +4,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 public class WebpagesLogger {
-    private Set<String> webpages = new HashSet<>();
+    private final Set<String> webpages = new HashSet<>();
     private int totalVisits;
 
     public void add(String webpage) {

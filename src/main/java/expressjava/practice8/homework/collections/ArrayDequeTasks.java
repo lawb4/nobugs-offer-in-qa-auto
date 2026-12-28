@@ -1,6 +1,7 @@
 package expressjava.practice8.homework.collections;
 
 import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class ArrayDequeTasks {
     public static void main(String[] args) {
@@ -10,7 +11,7 @@ public class ArrayDequeTasks {
     }
 
     public static void task1() {
-        ArrayDeque<Integer> deque = new ArrayDeque<>();
+        Deque<Integer> deque = new ArrayDeque<>();
 
         for (int i = 0; i < 5; i++) {
             deque.add(i);
@@ -19,7 +20,7 @@ public class ArrayDequeTasks {
     }
 
     public static void task2() {
-        ArrayDeque<Integer> stack = new ArrayDeque<>();
+        Deque<Integer> stack = new ArrayDeque<>();
 
         for (int i = 0; i < 5; i++) {
             stack.add(i);
@@ -31,7 +32,7 @@ public class ArrayDequeTasks {
     }
 
     public static void task3() {
-        ArrayDeque<Integer> deque = new ArrayDeque<>();
+        Deque<Integer> deque = new ArrayDeque<>();
 
         for (int i = 1; i < 4; i++) {
             deque.add(i);

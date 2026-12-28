@@ -5,7 +5,7 @@ import java.util.Set;
 
 public class UserIdRegistry {
 
-    private Set<Integer> userIdRegistry = new HashSet<>();
+    private final Set<Integer> userIdRegistry = new HashSet<>();
 
     public void add(int id) {
         userIdRegistry.add(id);

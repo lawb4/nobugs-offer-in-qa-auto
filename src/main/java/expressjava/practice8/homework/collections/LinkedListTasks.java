@@ -16,7 +16,7 @@ public class LinkedListTasks {
     }
 
     public static void task1() {
-        LinkedList<String> str = new LinkedList<>();
+        List<String> str = new LinkedList<>();
 
         str.add("s1");
         str.add("s2");
@@ -48,7 +48,7 @@ public class LinkedListTasks {
     }
 
     public static void task4() {
-        LinkedList<Integer> ints = new LinkedList<>(List.of(1, 2, 3, 4, 5));
+        List<Integer> ints = new LinkedList<>(List.of(1, 2, 3, 4, 5));
 
         int sum = 0;
         for (Integer num : ints) {
@@ -58,7 +58,7 @@ public class LinkedListTasks {
     }
 
     public static void task5() {
-        LinkedList<Integer> ints = new LinkedList<>(List.of(1, 2, 3, 4, 5));
+        List<Integer> ints = new LinkedList<>(List.of(1, 2, 3, 4, 5));
 
         ListIterator<Integer> listIterator = ints.listIterator();
 

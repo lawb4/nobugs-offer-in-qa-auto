@@ -1,6 +1,7 @@
 package expressjava.practice8.homework.collections;
 
 import java.util.PriorityQueue;
+import java.util.Queue;
 
 public class PriorityQueueTasks {
     public static void main(String[] args) {
@@ -8,7 +9,7 @@ public class PriorityQueueTasks {
     }
 
     public static void task1() {
-        PriorityQueue<Integer> queue = new PriorityQueue<>();
+        Queue<Integer> queue = new PriorityQueue<>();
 
         queue.add(2);
         queue.add(1);

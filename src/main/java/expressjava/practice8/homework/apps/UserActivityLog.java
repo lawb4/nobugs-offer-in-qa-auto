@@ -4,8 +4,8 @@ import java.util.Deque;
 import java.util.LinkedList;
 
 public class UserActivityLog {
-    private Deque<String> undoStack = new LinkedList<>();
-    private Deque<String> redoStack = new LinkedList<>();
+    private final Deque<String> undoStack = new LinkedList<>();
+    private final Deque<String> redoStack = new LinkedList<>();
 
     public void add(String action) {
         undoStack.offerFirst(action);
@@ -31,7 +31,21 @@ public class UserActivityLog {
     }
 
     public static void main(String[] args) {
+        System.out.println("Успешный сценарий с redo():");
+
         UserActivityLog userActivityLog = new UserActivityLog();
+
+        userActivityLog.add("A"); // undoStack: [A] ; redoStack: []
+        userActivityLog.add("B"); // undoStack: [B, A] ; redoStack: []
+        userActivityLog.undo(); // undoStack: [A] ; redoStack: [B]
+        userActivityLog.redo(); // undoStack: [B, A] ; redoStack: []
+
+        System.out.println("undoStack: " + userActivityLog.undoStack); // undoStack: [B, A]
+        System.out.println("redoStack: " + userActivityLog.redoStack); // redoStack: []
+
+        System.out.println("Сценарий с невозможностью повтора после добавления нового действия:");
+
+        userActivityLog = new UserActivityLog();
 
         userActivityLog.add("A"); // undoStack: [A] ; redoStack: []
         userActivityLog.add("B"); // undoStack: [B, A] ; redoStack: []
